@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocean - ARGO 3D Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.0.100/build/spline-viewer.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-water"></i> ARGO
+        </div>
+        <nav>
+            <a href="#unveiling">About</a>
+            <a href="#transforming">Features</a>
+            <a href="#hero" class="btn-secondary">Learn More</a>
+            <a href="#" class="btn-secondary">Login</a>
+        </nav>
+    </header>
+
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Login</h2>
+            <p>Please enter your login details to continue.</p>
+            <form>
+                <input type="text" placeholder="Email / Username" required>
+                <input type="password" placeholder="Password" required>
+                <div class="remember-me">
+                    <input type="checkbox" id="remember-me">
+                    <label for="remember-me">Remember me</label>
+                </div>
+                <button type="submit" class="btn-primary">Login</button>
+            </form>
+            <div class="extra-links">
+                <a href="#">Forgot Password?</a>
+                <a href="#">Sign Up</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="forgot-password-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Forgot Password</h2>
+            <p>Enter your email address and we'll send you a link to reset your password.</p>
+            <form>
+                <input type="email" placeholder="Email Address" required>
+                <button type="submit" class="btn-primary">Send Reset Link</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="signup-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Sign Up</h2>
+            <p>Create an account to get started.</p>
+            <form>
+                <input type="text" placeholder="Username" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="btn-primary">Create Account</button>
+            </form>
+        </div>
+    </div>
+
+    <main>
+        <section id="hero" class="full-width-container">
+    <div class="background-image-container">
+        <img src="water-moving-8839795.webp" alt="Clear blue water splashing">
+    </div>
+    <div class="text-content-overlay">
+        <h1>Welcome to the Ocean</h1>
+        <p>Dive into the world of ARGO ocean data and unlock a wealth of insights. Our platform combines powerful data visualization and AI-driven analysis.</p>
+        <a href="#" class="btn-primary">Explore Now <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+</section>
+
+        <section id="unveiling" class="grid-container alt-bg">
+            <div class="text-content hidden">
+                <h2>Unveiling Ocean</h2>
+                <p>Harness the power of ARGO ocean data to uncover the hidden secrets of the deep.</p>
+                <a href="#" class="btn-primary">Discover More</a>
+            </div>
+            <div class="chatbot-container hidden">
+                <div class="chat-header">
+                    <h3>AI Assistant</h3>
+                </div>
+                <div class="chat-box" id="chat-box">
+                    <div class="message bot-message">
+                        <p>Hello! How can I help you with ARGO data today?</p>
+                    </div>
+                </div>
+                <div class="chat-input">
+                    <input type="text" id="user-input" placeholder="Ask a question...">
+                    <button id="send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section id="transforming" class="grid-container alt-bg">
+            <div class="text-content hidden">
+                <h2>Transforming Ocean</h2>
+                <p>Leverage the latest advancements in data science and AI to gain a deeper understanding of the ARGO data.</p>
+                <a href="#" class="btn-primary">Learn More</a>
+            </div>
+            <div class="animation-container hidden">
+                <spline-viewer url="https://prod.spline.design/ffV-2aE3P-Fp2L2p/scene.splinecode"></spline-viewer>
+            </div>
+        </section>
+
+        <section id="empowering" class="grid-container">
+            <div class="text-content hidden">
+                <h2>Empowering Ocean</h2>
+                <p>At the heart of our platform lies a powerful combination of ARGO ocean data, advanced data processing, and AI-driven analytics.</p>
+                <a href="#" class="btn-primary">Learn More</a>
+            </div>
+            <div class="image-container hidden">
+                <img src="https://images.unsplash.com/photo-1611095965923-6352359336a7?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Dashboard application mockup">
+            </div>
+        </section>
+
+        <section id="quick-actions" class="full-width-container alt-bg">
+            <div class="text-content-overlay">
+                <h2>Quick Actions</h2>
+                <p>Access key features and data points instantly.</p>
+                <div class="quick-action-grid">
+                    <a href="#" class="quick-action-btn">
+                        <i class="fa-solid fa-temperature-half"></i>
+                        <span>Temperature</span>
+                    </a>
+                    <a href="#" class="quick-action-btn">
+                        <i class="fa-solid fa-salt-shaker"></i>
+                        <span>Salinity</span>
+                    </a>
+                    <a href="#" class="quick-action-btn">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        <span>Map</span>
+                    </a>
+                    <a href="#" class="quick-action-btn">
+                        <i class="fa-solid fa-user-circle"></i>
+                        <span>Profile</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo">
+                    <i class="fa-solid fa-water"></i> ARGO
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul><li><a href="#">Home</a></li><li><a href="#">About</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Our Services</h4>
+                <ul><li><a href="#">Data Visualization</a></li><li><a href="#">AI Analytics</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Connect With Us</h4>
+                <ul><li><a href="#">Twitter</a></li><li><a href="#">LinkedIn</a></li></ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
